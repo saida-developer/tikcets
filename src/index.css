@@ -1,0 +1,416 @@
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: Arial, sans-serif ;
+    background: #160f20;
+    color: #faf8f9;
+
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+a{
+    text-decoration: none;
+    color: #faf8f9;
+}
+
+
+button {
+    cursor: pointer;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: #21172c;
+    border-bottom: 1px solid #493454;
+
+}
+
+header a{
+    margin: 0 10px;
+}
+
+.header-btn{
+    background: #531313;
+    color: #fff;
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 25px;
+    margin-right: 15px;
+
+}
+.header-btn:hover{
+    background: #469193;
+}
+
+#home {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #21132e, #48235b, #160f20);
+}
+
+.home h2 {
+    color: #d58aff;
+    margin-bottom: 20px;
+}
+
+.home h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.home p {
+    color: #ccc;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.home-btn,
+.home-btn2 {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 25px;
+    margin-right: 15px;
+}
+.home-btn:hover{
+    background: #332033;
+}
+.home-btn {
+    background: #c45be8;
+    color: #fff;
+}
+.home-btn2:hover {
+    background: #4a304a;
+}
+.home-btn2 {
+    border: 1px solid #c45be8;
+    color: #ddd;
+}
+
+#concerts {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+#concerts h1 {
+    color: #d58aff;
+    font-size: 38px;
+}
+
+.concert-text {
+    color: #ccc;
+    margin: 15px 0 35px;
+}
+
+.concerts {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.concerts-card {
+    background: #291d35;
+    width: 280px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.concerts-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.concerts-card h2 {
+    color: #870505;
+    margin: 15px 0 8px;
+}
+
+.concerts-card p {
+    color: #ccc;
+    margin-top: 8px;
+}
+
+
+#artists {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+#artists h1 {
+    color: #d58aff;
+    font-size: 38px;
+}
+
+#artists  p {
+    color: #ccc;
+    margin: 15px 0 35px;
+}
+
+.artists {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.artist-card {
+    width: 220px;
+    background: #291d35;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.artist-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.artist-card h2 {
+    color: #f606f6;
+    margin-top: 15px;
+}
+
+.artist-card p {
+    color: #ccc;
+    margin-top: 8px;
+}
+
+#about {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.about-text {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-text h1 {
+    color: #d58aff;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: #ccc;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+#about  h2 {
+    color: white;
+    margin: 50px 0 30px;
+}
+
+.about-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.about-card {
+    background: #291d35;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 15px;
+}
+
+.about-card h3 {
+    color: #d58aff;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: #ccc;
+    line-height: 1.5;
+}
+
+#contact {
+    padding: 60px 10%;
+    color: white;
+}
+
+
+ .contact h1 {
+    width: 99%;
+}
+.contact p {
+    text-align: center;
+    justify-content: center;
+}
+ .contacts {
+     text-align: center;
+    background: #49365c;
+    padding: 25px;
+    border-radius: 20px;
+    width: 30%;
+}
+
+#contact input,
+#contact textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border: none;
+    box-sizing: border-box;
+}
+
+#contact button {
+    background: #d58aff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+#contact .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+ .contact {
+    width: 100%;
+    text-align: center;
+}
+
+ .contacts {
+    width: 400px;
+    text-align: center;
+    margin: 20px auto;
+}
+
+#contact input,
+#contact textarea {
+    width: 400px;
+    margin: 10px auto;
+}
+
+#contact button {
+    display: block;
+    margin: 15px auto;
+}
+
+
+
+
+
+#buy {
+    padding: 50px;
+    text-align: center;
+    color: white;
+}
+
+.buy h1 {
+    color: #d58aff;
+    padding-bottom: 9px;
+}
+
+.buy {
+    background: #291d35;
+    padding: 20px;
+    width: 360px;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+.buy input,
+.buy select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+}
+
+.buy button {
+    background: #c45be8;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+
+}
+
+
+.footer{
+    background: #17121d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.notfound h1 {
+    text-align: center;
+    font-size: 110px;
+    color: #c879e8;
+    margin: 0;
+}
+.notfound h2 {
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    padding-bottom: 9px;
+}
+.notfound p {
+    text-align: center;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+.notfound-btn {
+    background: #8844a5;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    text-align: center;
+}
+.notfound-btn:hover {
+    background: #a94bd0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
